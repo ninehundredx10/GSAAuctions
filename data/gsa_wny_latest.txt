@@ -1,2 +1,14 @@
-Fetched 796 total listings; 0 matched state=NY + WNY zip filter.
+Fetched 997 total listings; 3 matched state=NY + WNY zip filter.
+
+- Stryker InTouch Hospital Beds
+    BUFFALO, NY 14215  |  ends 2026-12-14  |  high bid $0  |  sale #1-1-QSC-I-27-073
+    https://www.gsaauctions.gov/auctions/preview/384824
+
+- 2015 CHEVROLET EQUINOX
+    BUFFALO, NY 14207  |  ends 2026-12-09  |  high bid $650.0  |  sale #1-1-QSC-V-27-004
+    https://www.gsaauctions.gov/auctions/preview/385119
+
+- 2019 JEEP CHEROKEE 
+    BUFFALO, NY 14207  |  ends 2026-12-09  |  high bid $1550.0  |  sale #1-1-QSC-V-27-004
+    https://www.gsaauctions.gov/auctions/preview/385120
 
