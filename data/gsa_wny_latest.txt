@@ -1,30 +1,6 @@
-Fetched 760 total listings; 7 matched state=NY + WNY zip filter.
-
-- Food Thermometer
-    MEDINA, NY 14103  |  ends 2026-12-23  |  high bid $0  |  sale #1-1-QSC-I-27-089
-    https://www.gsaauctions.gov/auctions/preview/386482
-
-- Overhead Projector and Screen
-    MEDINA, NY 14103  |  ends 2026-12-23  |  high bid $0  |  sale #1-1-QSC-I-27-089
-    https://www.gsaauctions.gov/auctions/preview/386483
-
-- Lenovo Laptops
-    MEDINA, NY 14103  |  ends 2026-12-23  |  high bid $25.0  |  sale #1-1-QSC-I-27-089
-    https://www.gsaauctions.gov/auctions/preview/386484
-
-- Torque Drills
-    MEDINA, NY 14103  |  ends 2026-12-23  |  high bid $0  |  sale #1-1-QSC-I-27-089
-    https://www.gsaauctions.gov/auctions/preview/386485
-
-- High Speed Drills
-    MEDINA, NY 14103  |  ends 2026-12-23  |  high bid $0  |  sale #1-1-QSC-I-27-089
-    https://www.gsaauctions.gov/auctions/preview/386486
-
-- 3/8 Drills
-    MEDINA, NY 14103  |  ends 2026-12-23  |  high bid $0  |  sale #1-1-QSC-I-27-089
-    https://www.gsaauctions.gov/auctions/preview/386487
+Fetched 441 total listings; 1 matched state=NY + WNY zip filter.
 
 -  LED Downlight Reflector Trims
-    BUFFALO, NY 14215  |  ends 2026-12-28  |  high bid $0  |  sale #1-1-QSC-I-27-080
+    BUFFALO, NY 14215  |  ends 2026-12-28  |  high bid $25.0  |  sale #1-1-QSC-I-27-080
     https://www.gsaauctions.gov/auctions/preview/386570
 
